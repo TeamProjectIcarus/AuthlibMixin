@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "org.icarus.authlibmixin.mixin",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AuthenticationServiceMixin",
+    "EnvironmentParserMixin",
+    "ProfileRepositoryMixin",
+    "SessionServiceMixin",
+    "ServicesMixin",
+    "TextureUrlCheckerMixin",
+    "ServerLoginMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "id": "example",
-  "version": "1.0.0",
+  "id": "authlibmixin",
+  "version": "${version}",
   "mixins": [
-    "mixins.example.core.json"
+    "mixins.authlibmixin.json"
   ]
 }

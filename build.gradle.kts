@@ -7,7 +7,24 @@ dependencies {
 
   compileOnly(libs.ignite)
   compileOnly(libs.mixin)
-  compileOnly(libs.mixinExtras)
+  testImplementation("org.junit.jupiter:junit-jupiter:5.12.2")
+  testRuntimeOnly("org.junit.platform:junit-platform-launcher:1.12.2")
+}
 
-  annotationProcessor(libs.mixinExtras)
+tasks.test {
+  useJUnitPlatform()
+}
+
+tasks.processResources {
+  val modVersion = project.version.toString()
+  inputs.property("version", modVersion)
+  filesMatching("ignite.mod.json") {
+    expand("version" to modVersion)
+  }
+}
+
+tasks.withType<Jar>().configureEach {
+  from(listOf("LICENSE", "LICENSE-Ignite", "NOTICE")) {
+    into("META-INF")
+  }
 }
