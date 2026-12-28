@@ -1,6 +1,6 @@
 # AuthlibMixin
 
-基于 Ignite Mixin 的 authlib injector
+基于 Ignite Mixin 的 authlib injector。
 
 ## 安装
 
